@@ -1,0 +1,18 @@
+permissions:
+  commands:
+    люрк: { roles: ["viewer"], cooldown: 2 }
+    шо:   { roles: ["viewer"], cooldown: 10 }
+
+    тиць: { roles: ["viewer"], cooldown: 3 }
+    кусь: { roles: ["viewer"], cooldown: 3 }
+    боньк: { roles: ["viewer"], cooldown: 3 }
+
+    тг:   { roles: ["viewer"], cooldown: 2 }
+    ют:   { roles: ["viewer"], cooldown: 2 }
+    меми: { roles: ["viewer"], cooldown: 2 }
+
+    кліп: { roles: ["broadcaster", "mod"], cooldown: 15 }
+    шот:  { roles: ["broadcaster", "mod"], cooldown: 30 }
+
+    втг:  { roles: ["broadcaster", "mod"], cooldown: 5 }
+    вдс:  { roles: ["broadcaster", "mod"], cooldown: 5 }

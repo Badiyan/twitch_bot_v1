@@ -1,0 +1,22 @@
+include:
+  - configs/twitch.yaml
+  - configs/features.yaml
+  - configs/openai.yaml
+  - configs/services.yaml
+
+  - configs/notifications.yaml
+  - configs/idle_lurk.yaml
+  - configs/announcements.yaml
+
+  - configs/info_links.yaml
+  - configs/interactions.yaml
+
+  - configs/reactions.yaml
+  - configs/permissions.yaml
+
+  - configs/commands_meta.yaml
+  - configs/commands.yaml
+
+# тут можеш робити локальні оверрайди (необов’язково)
+# features:
+#   shot: false

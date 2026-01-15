@@ -1,0 +1,7 @@
+telegram:
+  bot_token: ""         # або ENV TG_BOT_TOKEN
+  chat_id: ""   # або ENV TG_CHAT_ID
+
+discord:
+  webhook_url: "" # або ENV DISCORD_WEBHOOK_URL
+

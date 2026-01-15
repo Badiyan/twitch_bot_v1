@@ -1,0 +1,17 @@
+commands_meta:
+  люрк:  { desc: "рандомний lurk-меседж", show: true }
+  шо:    { desc: "питання до GPT", show: true, usage: "!шо питання" }
+
+  тиць:  { desc: "обійняти когось", show: true, usage: "!тиць @нік" }
+  кусь:  { desc: "дружній кусь", show: true, usage: "!кусь @нік" }
+  боньк: { desc: "мемний боньк", show: true, usage: "!боньк @нік" }
+
+  тг:    { desc: "посилання на Telegram", show: true }
+  ют:    { desc: "посилання на YouTube", show: true }
+  меми:  { desc: "мем-канал", show: true }
+
+  кліп:  { desc: "створити кліп (мод/стрімер)", show: true }
+  шот:   { desc: "скрін зі стріму (мод/стрімер)", show: true }
+
+  втг:   { desc: "написати в Telegram (мод/стрімер)", show: false }
+  вдс:   { desc: "написати в Discord (мод/стрімер)", show: false }

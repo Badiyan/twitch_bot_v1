@@ -1,0 +1,5 @@
+twitch:
+  app_id: ""        # або ENV TWITCH_APP_ID
+  app_secret: ""    # або ENV TWITCH_APP_SECRET
+  channel: ""
+  command_prefix: "!"

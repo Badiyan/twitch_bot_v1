@@ -1,0 +1,9 @@
+features:
+  command_router: true
+  idle_lurk: true
+  reactions: true
+  clip: true
+  shot: true
+  notifications: true
+  gpt: true
+  announcements: true

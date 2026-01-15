@@ -1,0 +1,19 @@
+announcements:
+  enabled: true
+  interval_seconds: 900
+  min_chat_activity_age: 20
+  cooldown_seconds: 900
+  allow_send_when_idle: true
+  sequences:
+    - name: "tg"
+      weight: 3
+      messages:
+        - "📨"
+    - name: "tg_anons"
+      weight: 2
+      messages:
+        - ""
+    - name: "rules"
+      weight: 1
+      messages:
+        - "💧 І так, вода — топ. Перевір стакан 😄"

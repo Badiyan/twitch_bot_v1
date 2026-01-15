@@ -1,0 +1,84 @@
+commands:
+  команди:
+    type: help
+
+  help:
+    type: alias
+    to: команди
+
+  люрк:
+    type: lurk
+
+  шо:
+    type: gpt
+
+  тиць:
+    type: interaction
+    kind: тиць
+
+  кусь:
+    type: interaction
+    kind: кусь
+
+  боньк:
+    type: interaction
+    kind: боньк
+
+  тг:
+    type: info
+    key: tг
+
+  ют:
+    type: info
+    key: ют
+
+  меми:
+    type: info
+    key: меми
+
+  кліп:
+    type: clip
+
+  шот:
+    type: shot
+
+  втг:
+    type: say_tg
+
+  вдс:
+    type: say_dc
+
+  правила:
+    type: reply
+    random: true
+    messages:
+      - "Без токсіка, без політики, без образ — лампово сидимо 🫶"
+      - "Будьмо людьми: повага > все інше."
+
+  обійняти:
+    type: alias
+    to: тиць
+
+  лурк:
+    type: alias
+    to: люрк
+
+  бонк:
+    type: alias
+    to: боньк
+
+  бамц:
+    type: alias
+    to: боньк
+
+  ам:
+    type: alias
+    to: кусь
+
+  кмд:
+    type: alias
+    to: команди
+
+  cmd:
+    type: alias
+    to: команди
